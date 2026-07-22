@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { lusitanaFont } from "@/app/ui/font";
+import { lusitanaFont } from "@/app/ui/fonts";
 import Search from '@/app/ui/search';
 import {
   CustomersTableType,

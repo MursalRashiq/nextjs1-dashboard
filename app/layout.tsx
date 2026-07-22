@@ -1,5 +1,5 @@
 import "./ui/global.css";
-import { interFont, lusitanaFont } from "./ui/font";
+import { interFont, lusitanaFont } from "./ui/fonts";
 export default function RootLayout({
   children,
 }: {
